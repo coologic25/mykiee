@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>For Myka</title>
+<meta name="claude:search" content="A romantic birthday gift page in deep wine, blush and blue. A heart made of portraits opens like a velvet curtain onto a photo gallery, a birthday letter, a love song player and a blue bouquet where every flower opens a note.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noimageindex">
+<meta name="theme-color" content="#25060f">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='%238d2440' d='M12 21C3 14 1 10 3 6s7-3 9 1c2-4 7-5 9-1s0 8-9 15z'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="wg" cx=".38" cy=".3"><stop stop-color="#c2415f"/><stop offset="1" stop-color="#7a1530"/></radialGradient>
+    <g id="wax"><path d="M0-40c12-2 17 5 27 10s15 14 14 26-3 22-12 31-19 13-31 12-24-2-31-12-10-18-9-30 6-21 15-28 16-8 27-9z" fill="url(#wg)"/><circle r="28" fill="none" stroke="#5e0e23" stroke-opacity=".55" stroke-width="2.5"/><path d="M0 17C-19 3-21-6-17-12S-3-16 0-6C3-16 13-18 17-12S19 3 0 17z" fill="#f0b9c3"/></g></defs></svg>
+<div id="intro">
+  <div class="cur l"></div><div class="cur r"></div><canvas id="dots"></canvas>
+  <p class="script">For <span data-name></span></p>
+  <button id="heart" class="out" aria-label="Open your gift"></button>
+  <p class="tap">Tap the heart to open</p>
+</div>
+
+<main id="home">
+  <div class="hero"><img src="photos/25.jpg" alt=""><h1>Happy birthday, <span class="script" data-name></span></h1></div>
+  <div class="side">
+    <p class="say" id="say"></p>
+    <div class="cards">
+      <button class="card" data-go="gallery"><img class="ph" src="photos/12.jpg" alt=""><b>Your photos</b></button>
+      <button class="card c-let" data-go="letter"><svg viewBox="0 0 400 270"><rect y="0" width="400" height="270" rx="6" fill="#fff6f5"/><path d="M0 266l150-122M400 266L250 144" stroke="#e3bcc2" stroke-width="3"/><path d="M0 4h400L216 158q-16 12-32 0z" fill="#f4d9dc" stroke="#e3bcc2" stroke-width="3"/><use href="#wax" x="200" y="150"/></svg><b>A letter for you</b></button>
+      <button class="card c-mus" data-go="music"><svg viewBox="0 0 300 300"><circle cx="150" cy="150" r="146" fill="#14030a"/><g fill="none" stroke="#fff" stroke-opacity=".13"><circle cx="150" cy="150" r="130"/><circle cx="150" cy="150" r="114"/><circle cx="150" cy="150" r="98"/><circle cx="150" cy="150" r="82"/></g><circle cx="150" cy="150" r="58" fill="#d98a9b"/><circle cx="150" cy="150" r="7" fill="#14030a"/></svg><b>Love songs</b></button>
+      <button class="card c-flo" data-go="flowers"><img class="bq" src="flowers/bouquet.webp" alt=""><b>Flowers, for you</b></button>
+    </div>
+  </div>
+</main>
+
+<section class="page" id="gallery" hidden><div class="in">
+  <h2>I could look at you all day</h2>
+  <p class="lead">Tap a photo to see it bigger.</p>
+  <div class="chips" id="chips"><button data-f="all" aria-pressed="true">All</button><button data-f="her" aria-pressed="false">Just you</button><button data-f="us" aria-pressed="false">You and me</button></div>
+  <div id="grid"></div>
+</div></section>
+<dialog id="box" aria-label="Photo viewer"><button id="x">Close</button><div class="reel" id="reel"></div><button id="pv">Previous</button><button id="nx">Next</button></dialog>
+
+<section class="page" id="letter" hidden>
+  <button id="env"><svg viewBox="0 0 400 270">    <rect width="400" height="270" rx="6" fill="#fff6f5"/><path d="M0 266l150-122M400 266L250 144" stroke="#e3bcc2" stroke-width="2"/><path id="flap" style="transform-origin:200px 3px" d="M0 3h400L216 158q-16 12-32 0z" fill="#f4d9dc" stroke="#e3bcc2" stroke-width="2"/><g id="seal"><use href="#wax" x="200" y="150"/></g></svg><span>Open your letter</span></button>
+  <article class="paper" id="paper" hidden></article>
+</section>
+
+<section class="page" id="music" hidden><div class="in">
+  <h2>Songs that sound like you</h2>
+  <div id="deck"><svg id="lp" viewBox="0 0 300 300" role="img" aria-label="Vinyl record"><defs><clipPath id="lab"><circle cx="150" cy="150" r="62"/></clipPath><linearGradient id="sh" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".2"/><stop offset=".4" stop-color="#fff" stop-opacity="0"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".14"/></linearGradient></defs><circle cx="150" cy="150" r="148" fill="#120208"/><g fill="none" stroke="#fff" stroke-opacity=".1"><circle cx="150" cy="150" r="138"/><circle cx="150" cy="150" r="126"/><circle cx="150" cy="150" r="114"/><circle cx="150" cy="150" r="102"/><circle cx="150" cy="150" r="90"/><circle cx="150" cy="150" r="78"/></g><g id="disc"><circle cx="150" cy="150" r="66" fill="#d98a9b"/><image href="heart/01.jpg" x="88" y="88" width="124" height="124" clip-path="url(#lab)"/></g><circle cx="150" cy="150" r="148" fill="url(#sh)"/><circle cx="150" cy="150" r="5" fill="#120208"/></svg><div id="yt"></div></div>
+  <p id="now"></p><p id="msg" role="status"></p>
+  <div id="songs"></div>
+  <form id="add"><label for="link">Want a different song? Paste a YouTube link</label><div><input id="link" inputmode="url" autocomplete="off" placeholder="https://youtu.be/..."><button class="go">Play</button></div></form>
+</div></section>
+
+<section class="page" id="flowers" hidden>
+  <h2>Flowers that never wilt</h2>
+  <p class="lead">Tap each one. They all have something to say.</p>
+  <div id="stage"></div>
+  <div id="note" aria-live="polite"></div>
+</section>
+
+<button class="back" id="back" hidden>Back</button>
+<button id="mini" aria-label="Play or pause music" hidden><svg viewBox="0 0 24 24"><path id="ico" d=""/></svg></button>
+<audio id="au" loop preload="none"></audio>
+<div id="star"></div><canvas id="fx"></canvas>
+<script src="edit-me.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
